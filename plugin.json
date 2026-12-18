@@ -1,0 +1,17 @@
+{
+  "name": "mfg-iso9001-qms-documentation",
+  "displayName": "Xây dựng hệ thống tài liệu Quản lý chất lượng ISO 9001:2015",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mfg-iso9001-qms-documentation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Xây dựng hệ thống tài liệu Quản lý chất lượng ISO 9001:2015 - Thiết kế cấu trúc hệ thống quản lý chất lượng (QMS) theo tiêu chuẩn ISO 9001:2015 | AI Skill Sản xuất & ISO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mfg-iso9001-qms-documentation cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mfg-iso9001-qms-documentation"
+  ]
+}
